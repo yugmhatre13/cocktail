@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sip & Savor - Random Cocktail Generator</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Sip & Savor</h1>
+            <p>Discover your next favorite drink</p>
+        </header>
+
+        <section class="cocktail-card">
+            <div id="loader" class="loader hidden">
+                <div class="spinner"></div>
+                <p>Mixing your drink...</p>
+            </div>
+
+            <div id="cocktail-content" class="cocktail-content hidden">
+                <div class="cocktail-image-container">
+                    <img id="cocktail-image" src="" alt="Cocktail Image">
+                    <div class="category-badge" id="cocktail-category"></div>
+                </div>
+                
+                <div class="cocktail-info">
+                    <h2 id="cocktail-name">Cocktail Name</h2>
+                    
+                    <div class="ingredients-section">
+                        <h3>Ingredients</h3>
+                        <ul id="cocktail-ingredients">
+                            <!-- Ingredients populate here -->
+                        </ul>
+                    </div>
+
+                    <div class="instructions-section">
+                        <h3>How to mix</h3>
+                        <p id="cocktail-instructions">Instructions go here.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="welcome-content" class="welcome-content">
+                <div class="welcome-icon">🍸</div>
+                <h2>Ready for a drink?</h2>
+                <p>Click the button below to get a random cocktail recipe.</p>
+            </div>
+        </section>
+
+        <div class="action-area">
+            <button id="get-cocktail-btn" class="primary-btn">
+                <span class="btn-text">Get Random Cocktail</span>
+                <span class="btn-icon">✨</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
